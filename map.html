@@ -62,10 +62,41 @@ loadData(["organizations", "sources"]).then(d => {
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: '&copy; OpenStreetMap contributors', maxZoom: 12
   }).addTo(map);
+  map.on("click zoomstart", collapseFan);
   ["f-type","f-lake","f-text"].forEach(id =>
     document.getElementById(id).addEventListener("input", render));
   render();
 });
+
+/* Constellation fan: cities holding several organizations show one hub
+   pebble with a count. Hover or click it and the pebbles fan out on legs
+   and STAY out for clicking; click open water or zoom to fold them back. */
+let fan = [], fanHub = null;
+const pebbleStyle = o => ({radius: 9, color: TYPE_COLORS[o.type] || "#4FC3C8",
+  fillColor: TYPE_COLORS[o.type] || "#4FC3C8", fillOpacity: .85, weight: 1.5});
+const popupHtml = o => `<b>${escapeHtml(o.name)}</b><br>${escapeHtml(o.asking_for || "No public ask on record")}`;
+const hubHtml = n => `<div style="width:28px;height:28px;border-radius:50%;background:#16414F;color:#fff;display:flex;align-items:center;justify-content:center;font:600 13px/1 var(--sans,sans-serif);border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);cursor:pointer">${n}</div>`;
+
+function collapseFan() { fan.forEach(x => x.remove()); fan = []; fanHub = null; }
+
+function spiderfy(hub, orgs) {
+  if (fanHub === hub) return;
+  collapseFan();
+  fanHub = hub;
+  const center = map.latLngToLayerPoint(hub.getLatLng());
+  const n = orgs.length;
+  const r = n <= 8 ? 40 : 40 + (n - 8) * 3;
+  orgs.forEach((o, i) => {
+    const ang = (2 * Math.PI * i) / n - Math.PI / 2;
+    const ll = map.layerPointToLatLng(
+      L.point(center.x + r * Math.cos(ang), center.y + r * Math.sin(ang)));
+    const leg = L.polyline([hub.getLatLng(), ll],
+      {color: "#16414F", weight: 1, opacity: .45, interactive: false}).addTo(map);
+    const m = L.circleMarker(ll, pebbleStyle(o)).addTo(map)
+      .bindPopup(popupHtml(o), {autoPan: false});
+    fan.push(leg, m);
+  });
+}
 
 function filtered() {
   const t = document.getElementById("f-type").value;
@@ -81,24 +112,33 @@ function filtered() {
 function render() {
   const list = filtered();
   document.getElementById("count").textContent = list.length + " of " + ORGS.length + " verified organizations";
+  collapseFan();
   markers.forEach(m => m.remove()); markers = [];
-  // Orgs often share a city (Ann Arbor, Chicago, Toronto…). Real coords stay honest in the
-  // data; here we fan any co-located pins out on a small golden-angle spiral so none hide.
-  const coordSeen = {};
+  // Group orgs sharing a city; singles render as pebbles, groups as hub pebbles
+  // that fan out into a constellation on hover/click (real coords stay honest in the data).
+  const groups = {};
   list.forEach(o => {
     if (o.lat && o.lng) {
       const key = o.lat.toFixed(3) + "," + o.lng.toFixed(3);
-      const n = coordSeen[key] || 0; coordSeen[key] = n + 1;
-      let lat = o.lat, lng = o.lng;
-      if (n > 0) {
-        const ang = n * 2.399963, r = 0.045 * Math.sqrt(n);
-        lat += r * Math.cos(ang); lng += r * Math.sin(ang) * 1.4;
-      }
-      const m = L.circleMarker([lat, lng], {
-        radius: 9, color: TYPE_COLORS[o.type] || "#4FC3C8",
-        fillColor: TYPE_COLORS[o.type] || "#4FC3C8", fillOpacity: .85, weight: 1.5
-      }).addTo(map).bindPopup(`<b>${escapeHtml(o.name)}</b><br>${escapeHtml(o.asking_for || "No public ask on record")}`);
-      markers.push(m);
+      (groups[key] = groups[key] || []).push(o);
+    }
+  });
+  Object.values(groups).forEach(g => {
+    if (g.length === 1) {
+      const o = g[0];
+      markers.push(L.circleMarker([o.lat, o.lng], pebbleStyle(o))
+        .addTo(map).bindPopup(popupHtml(o), {autoPan: false}));
+    } else {
+      const hub = L.marker([g[0].lat, g[0].lng], {
+        icon: L.divIcon({className: "", html: hubHtml(g.length), iconSize: [28, 28], iconAnchor: [14, 14]}),
+        title: g.length + " organizations here — click to fan out",
+        keyboard: true
+      }).addTo(map);
+      hub.on("click mouseover keypress", e => {
+        if (e.originalEvent && e.originalEvent.stopPropagation) e.originalEvent.stopPropagation();
+        spiderfy(hub, g);
+      });
+      markers.push(hub);
     }
   });
   const wrap = document.getElementById("org-list");
