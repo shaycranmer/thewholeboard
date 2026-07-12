@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's Working: The Whole Board</title>
+<meta name="description" content="Measurable wins against Great Lakes plastic pollution, with the playbooks that made them happen.">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">The Whole Board</a>
+  <div class="links">
+    <a href="map.html">The Map</a>
+    <a href="working.html" aria-current="page">What's Working</a>
+    <a href="openwater.html">Open Water</a>
+    <a href="report.html">The Report</a>
+    <a href="methodology.html">How We Know This</a>
+  </div>
+</nav>
+
+<h1 class="page-title">What changed, measurably, and how to copy it</h1>
+<p class="page-job">Wins with receipts. Each one ends in a playbook, because good news that can't be repeated is just nostalgia.</p>
+
+<div class="grid" id="wins" aria-live="polite"></div>
+
+<footer>Every number opens to its source · Data: <a href="data/wins.json" style="color:var(--glass)">wins.json</a> · openly downloadable</footer>
+
+<script src="js/site.js"></script>
+<script>
+loadData(["wins", "sources", "organizations"]).then(d => {
+  const orgName = id => (d.organizations.find(o => o.id === id) || {name:id}).name;
+  const wrap = document.getElementById("wins");
+  d.wins.forEach((w, i) => {
+    const card = document.createElement("div");
+    card.className = "card " + ["shadow-coral","shadow-sage","shadow-ochre","shadow-slate"][i % 4];
+    card.innerHTML =
+      `<div class="meet">${w.year} · ${w.tags.map(escapeHtml).join(" · ")}</div>` +
+      `<h3>${escapeHtml(w.title)}</h3>` +
+      `<div class="body"><b>What changed:</b> ${escapeHtml(w.what_changed)}<br><br>` +
+      `<b>How:</b> ${escapeHtml(w.how)}<br><br>` +
+      `<b>The playbook:</b> ${escapeHtml(w.playbook)}<br><br>` +
+      `<b>Who:</b> ${w.who.map(id => escapeHtml(orgName(id))).join(", ")} </div>`;
+    w.source_ids.forEach(id => card.querySelector(".body").appendChild(chipEl(d.sources, id)));
+    wrap.appendChild(card);
+  });
+});
+</script>
+</body>
+</html>

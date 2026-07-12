@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Water: The Whole Board</title>
+<meta name="description" content="Unclaimed work in Great Lakes plastic pollution: research questions, policy openings, and coordination gaps. First mover defines the field.">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">The Whole Board</a>
+  <div class="links">
+    <a href="map.html">The Map</a>
+    <a href="working.html">What's Working</a>
+    <a href="openwater.html" aria-current="page">Open Water</a>
+    <a href="report.html">The Report</a>
+    <a href="methodology.html">How We Know This</a>
+  </div>
+</nav>
+
+<h1 class="page-title">Open water: work no one has claimed</h1>
+<p class="page-job">In a fragmented field, a documented gap is a gift: the work you can take up without duplicating anyone. Some of these are a first mover's chance to define a field. None of them is an accusation; when we say "no one," we mean we found no public evidence, and we would love to be corrected.</p>
+
+<div class="filters" aria-label="Filter gaps">
+  <select id="f-type" aria-label="Filter by gap type">
+    <option value="">All types</option>
+    <option value="knowledge">Knowledge (research)</option>
+    <option value="policy">Policy</option>
+    <option value="coordination">Coordination</option>
+  </select>
+</div>
+
+<div class="grid" id="gaps" aria-live="polite"></div>
+
+<footer>Every number opens to its source · Data: <a href="data/gaps.json" style="color:var(--glass)">gaps.json</a> · openly downloadable · Corrections welcome</footer>
+
+<script src="js/site.js"></script>
+<script>
+let DATA;
+loadData(["gaps", "sources", "organizations"]).then(d => {
+  DATA = d;
+  document.getElementById("f-type").addEventListener("input", render);
+  render();
+});
+function render() {
+  const t = document.getElementById("f-type").value;
+  const orgName = id => (DATA.organizations.find(o => o.id === id) || {name:id}).name;
+  const wrap = document.getElementById("gaps");
+  wrap.innerHTML = "";
+  DATA.gaps.filter(g => !t || g.type === t).forEach((g, i) => {
+    const card = document.createElement("div");
+    card.className = "card " + ["shadow-slate","shadow-ochre","shadow-coral","shadow-sage"][i % 4];
+    card.innerHTML =
+      `<div class="meet">${escapeHtml(g.type)} gap · ${g.tags.map(escapeHtml).join(" · ")}</div>` +
+      `<h3>${escapeHtml(g.title)}</h3>` +
+      `<div class="body">${escapeHtml(g.invitation)}<br><br>` +
+      `<b>Who could claim it:</b> ${g.who_could.map(escapeHtml).join(", ")}<br>` +
+      `<b>Nearest neighbors:</b> ${g.adjacent_orgs.map(id => escapeHtml(orgName(id))).join(", ")} </div>`;
+    g.source_ids.forEach(id => card.querySelector(".body").appendChild(chipEl(DATA.sources, id)));
+    wrap.appendChild(card);
+  });
+}
+</script>
+</body>
+</html>

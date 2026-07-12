@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How We Know This: The Whole Board</title>
+<meta name="description" content="Methodology, sources, confidence flags, and the AI-human collaboration behind The Whole Board.">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">The Whole Board</a>
+  <div class="links">
+    <a href="map.html">The Map</a>
+    <a href="working.html">What's Working</a>
+    <a href="openwater.html">Open Water</a>
+    <a href="report.html">The Report</a>
+    <a href="methodology.html" aria-current="page">How We Know This</a>
+  </div>
+</nav>
+
+<h1 class="page-title">How we know this</h1>
+<p class="page-job">Trust is the product. Here's the methodology, the confidence system, the collaboration, and everything we don't know.</p>
+
+<div class="prose">
+  <h2>Why every fact is graded</h2>
+  <p>Every claim on this site carries a confidence flag: <b>⬤ strong</b> (peer-reviewed or government-published), <b>◐ moderate</b> (single study, advocacy-reported, or dated), or <b>○ flagged</b> (extrapolation, with the assumption stated). This exists because of how the site was made: an AI can misplace confidence, and a human can't check everything, so instead of implying certainty by tone, we declare it per claim. Click any chip to see the source, its type, and when we retrieved it. If you can't verify a claim in under sixty seconds, we've failed and want to know.</p>
+
+  <h2>Why AI, in a water-aware space</h2>
+  <p>Fair question: AI runs on data centers, and data centers are thirsty. We won't dodge that; the footprint is real and belongs in any honest accounting. Here's the other side of the ledger: the actors organized around capital, including the industries whose plastic fills these lakes, are adopting AI without hesitation, to extend reach and produce faster. Mission-driven organizations cannot afford to abdicate the same leverage. And beyond leverage: the people who will sit in the rooms deciding how water resources are used by and for this technology need tactile knowledge of it, not received opinions. You cannot legislate what you have never touched. Abdication isn't purity. It's unilateral disarmament, and a forfeited seat at the table.</p>
+
+  <h2>How the collaboration worked</h2>
+  <p>This project was built by a human researcher and an AI collaborator, deliberately and transparently. The AI did the wide synthesis: gathering public sources, cross-referencing, drafting, structuring data. The human did what humans do: direction, judgment, domain instinct, and, repeatedly and catch by catch, the correction of AI overreach. (Example: an early draft claimed organizations were "unaware" of each other's aligned asks. The human caught it: practitioners almost certainly know; what's missing is a public, durable record. The claim you'll find on this site is the corrected one.) Every substantive claim survived a human read for what the field calls face validity and we call the bullshit check.</p>
+
+  <h2>What we couldn't access, and what we don't know</h2>
+  <p>This synthesis is an April–July 2026 snapshot of public artifacts, and it has edges we want visible. Some of the region's best data is public in principle but gated in practice: the Alliance for the Great Lakes' Adopt-a-Beach dataset is available by email request, and EPA's GLENDA requires a free Central Data Exchange account (cdx.epa.gov); both access routes confirmed, neither yet incorporated. There is <b>no tribal data here by design</b>: under the CARE Principles for Indigenous Data Governance, the architecture holds space for Indigenous data under Indigenous authority, if and when nations choose to bring it, and not before. We did not attempt a Canadian provincial deep-dive, so Ontario's policy layer is thinner than the eight U.S. states'. And no economic modeling appears anywhere in this work, because none specific to Great Lakes plastic pollution could be found to cite, an absence Section 4 of the report names as a gap in the field itself. Insider knowledge always exceeds public artifacts; where we say something "does not exist," we mean no public evidence of it was found, and the corrections door below is open.</p>
+
+  <h2>The source registry</h2>
+  <p>Every live source chip on this site draws from one registry, rendered here directly from the same file the chips read (<code>data/sources.json</code>; download it, it's yours). The report's fuller numbered stub list lives in <a href="report.html#appendix-a">Appendix A</a>, being finalized into formatted citations.</p>
+  <ul id="source-registry" style="list-style:none;padding:0"></ul>
+
+  <h2 id="corrections">Corrections</h2>
+  <p>When this site says a program, channel, or map "does not exist," it means we found no public evidence of one. Insider knowledge always exceeds public artifacts. If you are the counterexample, if the thing we called missing is your job, we would genuinely love to hear it, and the data updates within days: one edit, one file, everywhere at once.</p>
+
+  <h2>All sources</h2>
+  <div id="source-list" style="font-family:var(--sans);font-size:15.5px"></div>
+</div>
+
+<footer>The Whole Board · Free forever · Data openly downloadable</footer>
+
+<script src="js/site.js"></script>
+<script>
+loadData(["sources"]).then(d => {
+  const wrap = document.getElementById("source-list");
+  Object.values(d.sources).forEach(s => {
+    const p = document.createElement("p");
+    const flag = s.confidence === "strong" ? "⬤" : s.confidence === "moderate" ? "◐" : "○";
+    p.innerHTML = `${flag} ${escapeHtml(s.citation)} · <a href="${encodeURI(s.url)}" target="_blank" rel="noopener" style="color:var(--glass)">${escapeHtml(s.url)}</a> <span style="color:var(--ink-soft)">(retrieved ${escapeHtml(s.retrieved)})</span>`;
+    wrap.appendChild(p);
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "plastics": {
+    "name": "Plastic Pollution",
+    "description": "22 million pounds of plastic enter the Great Lakes every year. This is the first lens on The Whole Board: who's responding, what's measurably worked, and what remains unclaimed.",
+    "accent": "#4FC3C8",
+    "status": "active"
+  },
+  "invasive-species": {
+    "name": "Invasive Species (Phragmites)",
+    "description": "The next lens. Research parked; drops into the same foundation when ready.",
+    "accent": "#8FA678",
+    "status": "planned"
+  },
+  "water-quantity": {
+    "name": "Water Quantity",
+    "description": "Planned lens aligned with regional research priorities.",
+    "accent": "#5B7A99",
+    "status": "planned"
+  }
+}

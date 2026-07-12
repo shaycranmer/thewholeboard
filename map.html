@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Map: The Whole Board</title>
+<meta name="description" content="Who's working on Great Lakes plastic pollution, filterable by state, lake, and organization type.">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="lib/leaflet.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">The Whole Board</a>
+  <div class="links">
+    <a href="map.html" aria-current="page">The Map</a>
+    <a href="working.html">What's Working</a>
+    <a href="openwater.html">Open Water</a>
+    <a href="report.html">The Report</a>
+    <a href="methodology.html">How We Know This</a>
+  </div>
+</nav>
+
+<h1 class="page-title">Who's near you, and who you should probably know</h1>
+<p class="page-job">Every organization we've verified so far, with what they do and what they're asking for. Click a pebble.</p>
+
+<div class="filters" role="search" aria-label="Filter organizations">
+  <select id="f-type" aria-label="Filter by organization type">
+    <option value="">All types</option>
+    <option value="nonprofit">Nonprofit</option>
+    <option value="federal">Federal</option>
+    <option value="state">State</option>
+    <option value="tribal">Tribal</option>
+    <option value="academic">Academic</option>
+    <option value="coordination">Coordination</option>
+  </select>
+  <select id="f-lake" aria-label="Filter by lake">
+    <option value="">All lakes</option>
+    <option>Superior</option><option>Michigan</option><option>Huron</option><option>Erie</option><option>Ontario</option>
+  </select>
+  <input id="f-text" type="search" placeholder="Search names and focus…" aria-label="Search organizations">
+  <span id="count" style="align-self:center;color:var(--ink-soft);font-size:15px"></span>
+</div>
+
+<div id="map" role="region" aria-label="Map of organizations. A text list of the same organizations follows below."></div>
+
+<div class="org-list" id="org-list" aria-live="polite"></div>
+
+<div class="prose">
+  <p><b>This map is community science applied to the field itself.</b> Every entry is traceable to a public source, which means the map grows only as fast as verification allows; the wider field is bigger than what you see here, and that is by design, not by oversight. If your organization is missing, or thinner here than it deserves, consider this your invitation: <a href="methodology.html#corrections" style="color:var(--glass)">add or correct your record</a>. The instrument improves in the hands of the people it measures.</p>
+</div>
+
+<footer>Every number opens to its source · Data: <a href="data/organizations.json" style="color:var(--glass)">organizations.json</a> · openly downloadable</footer>
+
+<script src="lib/leaflet.js"></script>
+<script src="js/site.js"></script>
+<script>
+let ORGS = [], SOURCES = {}, markers = [], map;
+
+loadData(["organizations", "sources"]).then(d => {
+  ORGS = d.organizations; SOURCES = d.sources;
+  map = L.map("map", {scrollWheelZoom:false}).setView([44.5, -84.5], 5);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: '&copy; OpenStreetMap contributors', maxZoom: 12
+  }).addTo(map);
+  ["f-type","f-lake","f-text"].forEach(id =>
+    document.getElementById(id).addEventListener("input", render));
+  render();
+});
+
+function filtered() {
+  const t = document.getElementById("f-type").value;
+  const l = document.getElementById("f-lake").value;
+  const q = document.getElementById("f-text").value.toLowerCase();
+  return ORGS.filter(o =>
+    (!t || o.type === t) &&
+    (!l || o.lakes.includes(l)) &&
+    (!q || (o.name + " " + o.focus.join(" ") + " " + o.asking_for).toLowerCase().includes(q))
+  );
+}
+
+function render() {
+  const list = filtered();
+  document.getElementById("count").textContent = list.length + " of " + ORGS.length + " verified organizations";
+  markers.forEach(m => m.remove()); markers = [];
+  // Orgs often share a city (Ann Arbor, Chicago, Toronto…). Real coords stay honest in the
+  // data; here we fan any co-located pins out on a small golden-angle spiral so none hide.
+  const coordSeen = {};
+  list.forEach(o => {
+    if (o.lat && o.lng) {
+      const key = o.lat.toFixed(3) + "," + o.lng.toFixed(3);
+      const n = coordSeen[key] || 0; coordSeen[key] = n + 1;
+      let lat = o.lat, lng = o.lng;
+      if (n > 0) {
+        const ang = n * 2.399963, r = 0.045 * Math.sqrt(n);
+        lat += r * Math.cos(ang); lng += r * Math.sin(ang) * 1.4;
+      }
+      const m = L.circleMarker([lat, lng], {
+        radius: 9, color: TYPE_COLORS[o.type] || "#4FC3C8",
+        fillColor: TYPE_COLORS[o.type] || "#4FC3C8", fillOpacity: .85, weight: 1.5
+      }).addTo(map).bindPopup(`<b>${escapeHtml(o.name)}</b><br>${escapeHtml(o.asking_for || "No public ask on record")}`);
+      markers.push(m);
+    }
+  });
+  const wrap = document.getElementById("org-list");
+  wrap.innerHTML = "";
+  list.forEach(o => {
+    const card = document.createElement("div");
+    card.className = "card";
+    const DEPTH_LABEL = {profiled: "fully profiled", listed: "listed", roster: "roster entry"};
+    const depthTag = o.depth ? ` · <span class="depth" title="How complete this record is. Profiled = programs and asks researched in depth; listed = core details from a public roster; roster entry = name and source only. Any organization can deepen its own entry.">${escapeHtml(DEPTH_LABEL[o.depth] || o.depth)}</span>` : "";
+    card.innerHTML =
+      `<div class="meet" style="color:${TYPE_COLORS[o.type]}">${escapeHtml(o.type)} · ${escapeHtml(o.base)}${depthTag}</div>` +
+      `<h3><span class="dot" style="background:${TYPE_COLORS[o.type]}"></span>${escapeHtml(o.name)}</h3>` +
+      `<div class="body"><b>Asking for:</b> ${escapeHtml(o.asking_for || "No public ask on record")}<br>` +
+      `<b>Focus:</b> ${o.focus.map(escapeHtml).join(", ")} · <a href="${encodeURI(o.url)}" target="_blank" rel="noopener" style="color:var(--glass)">site ↗</a> </div>`;
+    o.source_ids.forEach(id => card.querySelector(".body").appendChild(chipEl(SOURCES, id)));
+    wrap.appendChild(card);
+  });
+}
+</script>
+</body>
+</html>

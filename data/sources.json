@@ -1,0 +1,86 @@
+{
+  "src-rit-hoffman": {
+    "citation": "Hoffman, M. et al., Rochester Institute of Technology, Great Lakes plastic loading estimates and particle transport modeling",
+    "url": "https://www.rit.edu/news/researchers-study-plastic-pollution-great-lakes",
+    "type": "peer-reviewed",
+    "confidence": "strong",
+    "retrieved": "2026-06-12"
+  },
+  "src-rochman-lab": {
+    "citation": "Rochman Lab, University of Toronto, Great Lakes microplastic thresholds and fish sampling",
+    "url": "https://rochmanlab.com",
+    "type": "peer-reviewed",
+    "confidence": "strong",
+    "retrieved": "2026-06-12"
+  },
+  "src-adopt-a-beach": {
+    "citation": "Alliance for the Great Lakes, Adopt-a-Beach 20-year data analysis and 2023 annual summary",
+    "url": "https://adopt.greatlakes.org/s/",
+    "type": "program-data",
+    "confidence": "strong",
+    "retrieved": "2026-06-12"
+  },
+  "src-ijc-2024": {
+    "citation": "IJC Science Advisory Board, Final Report on Microplastics (November 2024)",
+    "url": "https://ijc.org/sites/default/files/SAB_MicroplasticsReport_2024.pdf",
+    "type": "government",
+    "confidence": "strong",
+    "retrieved": "2026-06-12"
+  },
+  "src-microbead-act": {
+    "citation": "Microbead-Free Waters Act (2015); 86% reduction in polyethylene microbead discharge",
+    "url": "https://www.congress.gov/bill/114th-congress/house-bill/1321",
+    "type": "government",
+    "confidence": "strong",
+    "retrieved": "2026-06-12"
+  },
+  "src-hr7543": {
+    "citation": "Plastic Pellet Free Waters Act, H.R.7543 (119th Congress) with Senate companion (March 2026)",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7543",
+    "type": "government",
+    "confidence": "strong",
+    "retrieved": "2026-07-02"
+  },
+  "src-wayne-state": {
+    "citation": "Wayne State University AI microplastic source library, Great Lakes Protection Fund award ($1.19M)",
+    "url": "https://glpf.org",
+    "type": "program-data",
+    "confidence": "strong",
+    "retrieved": "2026-06-12"
+  },
+  "src-glri-fy26": {
+    "citation": "Great Lakes Restoration Initiative FY2026 appropriation ($369M), ELPC statement on Senate passage",
+    "url": "https://elpc.org/news/elpc-commends-senate-for-passing-robust-funding-for-great-lakes-restoration-initiative-in-fy-2026/",
+    "type": "advocacy-reported",
+    "confidence": "moderate",
+    "retrieved": "2026-07-02"
+  },
+  "src-policy-landscape": {
+    "citation": "State plastic policy landscape compilation (bag/foam/preemption by state), The Whole Board research file, April 2026",
+    "url": "https://github.com/shaycranmer/thewholeboard",
+    "type": "our-synthesis",
+    "confidence": "moderate",
+    "retrieved": "2026-04-14"
+  },
+  "src-nurdle-survey": {
+    "citation": "Great Lakes beach nurdle survey, 42 of 66 beaches with significant pellet accumulation (19.1 pellets/m²)",
+    "url": "https://greatlakes.org",
+    "type": "peer-reviewed",
+    "confidence": "moderate",
+    "retrieved": "2026-04-14"
+  },
+  "src-landscape-research": {
+    "citation": "Great Lakes protection landscape, organizational research compilation (federal, state, tribal, academic, nonprofit, coordination tiers), The Whole Board research file",
+    "url": "https://github.com/shaycranmer/thewholeboard",
+    "type": "our-synthesis",
+    "confidence": "moderate",
+    "retrieved": "2026-04-14"
+  },
+  "src-how-coalition": {
+    "citation": "Healing Our Waters–Great Lakes Coalition, member organizations and state leads (healthylakes.org)",
+    "url": "https://www.healthylakes.org/in-your-state",
+    "type": "program-data",
+    "confidence": "moderate",
+    "retrieved": "2026-07-03"
+  }
+}
