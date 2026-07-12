@@ -4,11 +4,11 @@
 
 Twenty-two million pounds of plastic enter the Great Lakes every year. So do two hundred organizations' worth of response, spread across eight states, two countries, and tribal nations, each holding a piece of the picture no one else has. A global water crisis is just nested local water crises, and the people working them deserve to see the whole board they are part of. This site exists to help with that: to turn knowledge the field carries in its heads into public infrastructure that survives turnover, travels to newcomers, and can be laid on a decision-maker's desk.
 
-**Live site:** _(GitHub Pages URL after deploy; custom domain: thewholeboard.org)_
+**Live site:** https://shaycranmer.github.io/thewholeboard/ (custom domain thewholeboard.org to follow)
 
 ## What's here
 
-- **The Map**: every organization, filterable by type, lake, and focus, with what each is asking for
+- **The Map**: 64 verified organizations in Version 1, representing a wider 200+ organization ecosystem, filterable by type, lake, and focus, with what each is asking for
 - **What's Working**: measurable wins with the playbooks that made them happen
 - **Open Water**: unclaimed work, framed as invitations: research questions, policy openings, coordination gaps
 - **The Report**: *22 Million Pounds: Mapping the Response to Plastic Pollution in the Great Lakes*, the full narrative synthesis
@@ -41,10 +41,6 @@ then open http://localhost:8000. (On GitHub Pages it just works.)
 - No personal data, credentials, or private correspondence, ever. Organizational public info only.
 - One external runtime dependency exists: OpenStreetMap map tiles on The Map page. Everything else (including Leaflet) is vendored in `lib/`. If tiles are unreachable, the org list below the map carries the full content.
 
-## Status / TODO
+## Version 1 scope, stated plainly
 
-- [x] Site skeleton: all six pages, shared styles, source-chip system, sample data
-- [ ] Full data population from research files (`organizations.json` → 200+ records)
-- [ ] Report Sections 3, 5, 6 + appendices; pour full text into `report.html`; generate `report.pdf`
-- [ ] Needs-assessment responses incorporated
-- [ ] Deploy: GitHub Pages, then point thewholeboard.org
+The dataset holds **64 verified records** representing a wider ecosystem of 200+ organizations: 14 profiled in depth, 49 listed with core details from public sources, 1 roster-level entry. Every entry displays its depth tier, and every organization can correct or deepen its own record (see the corrections route on the How We Know This page). Version 2 grows the roster from coalition membership lists, incorporates needs-assessment responses from the field, and adds the Canadian provincial layer and the cross-dataset analyses described in the report's Section 6.

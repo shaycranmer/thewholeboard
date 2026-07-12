@@ -35,18 +35,18 @@
     "retrieved": "2026-06-12"
   },
   "src-hr7543": {
-    "citation": "Plastic Pellet Free Waters Act, H.R.7543 (119th Congress) with Senate companion (March 2026)",
+    "citation": "Plastic Pellet Free Waters Act, H.R.7543 (119th Congress)",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7543",
     "type": "government",
     "confidence": "strong",
     "retrieved": "2026-07-02"
   },
   "src-wayne-state": {
-    "citation": "Wayne State University AI microplastic source library, Great Lakes Protection Fund award ($1.19M)",
-    "url": "https://glpf.org",
+    "citation": "Mobilizing a Great Lakes Microplastic Action Network, Wayne State University, Great Lakes Protection Fund award ($1.19M, 4 years)",
+    "url": "https://glpf.org/funded-projects/mobilizing-a-great-lakes-microplastic-action-network/",
     "type": "program-data",
     "confidence": "strong",
-    "retrieved": "2026-06-12"
+    "retrieved": "2026-07-11"
   },
   "src-glri-fy26": {
     "citation": "Great Lakes Restoration Initiative FY2026 appropriation ($369M), ELPC statement on Senate passage",
@@ -64,10 +64,10 @@
   },
   "src-nurdle-survey": {
     "citation": "Great Lakes beach nurdle survey, 42 of 66 beaches with significant pellet accumulation (19.1 pellets/m²)",
-    "url": "https://greatlakes.org",
-    "type": "peer-reviewed",
+    "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-introduces-plastic-pellet-free-waters-act-to-address-pollution-in-great-lakes",
+    "type": "government-cited",
     "confidence": "moderate",
-    "retrieved": "2026-04-14"
+    "retrieved": "2026-07-11"
   },
   "src-landscape-research": {
     "citation": "Great Lakes protection landscape, organizational research compilation (federal, state, tribal, academic, nonprofit, coordination tiers), The Whole Board research file",
@@ -82,5 +82,12 @@
     "type": "program-data",
     "confidence": "moderate",
     "retrieved": "2026-07-03"
+  },
+  "src-microbead-study": {
+    "citation": "Reductions of Plastic Microbeads from Personal Care Products in Wastewater Effluents and Lake Waters Following Regulatory Actions, ACS ES&T Water",
+    "url": "https://pubs.acs.org/doi/10.1021/acsestwater.3c00526",
+    "type": "peer-reviewed",
+    "confidence": "strong",
+    "retrieved": "2026-07-11"
   }
 }
