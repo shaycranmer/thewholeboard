@@ -33,6 +33,18 @@
     <option value="academic">Academic</option>
     <option value="coordination">Coordination</option>
   </select>
+  <select id="f-state" aria-label="Filter by state or province">
+    <option value="">All states</option>
+    <option value="IL">Illinois</option>
+    <option value="IN">Indiana</option>
+    <option value="MI">Michigan</option>
+    <option value="MN">Minnesota</option>
+    <option value="NY">New York</option>
+    <option value="OH">Ohio</option>
+    <option value="PA">Pennsylvania</option>
+    <option value="WI">Wisconsin</option>
+    <option value="__region">Regional · binational · Canada</option>
+  </select>
   <select id="f-lake" aria-label="Filter by lake">
     <option value="">All lakes</option>
     <option>Superior</option><option>Michigan</option><option>Huron</option><option>Erie</option><option>Ontario</option>
@@ -63,7 +75,7 @@ loadData(["organizations", "sources"]).then(d => {
     attribution: '&copy; OpenStreetMap contributors', maxZoom: 12
   }).addTo(map);
   map.on("click zoomstart", collapseFan);
-  ["f-type","f-lake","f-text"].forEach(id =>
+  ["f-type","f-state","f-lake","f-text"].forEach(id =>
     document.getElementById(id).addEventListener("input", render));
   render();
 });
@@ -100,10 +112,12 @@ function spiderfy(hub, orgs) {
 
 function filtered() {
   const t = document.getElementById("f-type").value;
+  const st = document.getElementById("f-state").value;
   const l = document.getElementById("f-lake").value;
   const q = document.getElementById("f-text").value.toLowerCase();
   return ORGS.filter(o =>
     (!t || o.type === t) &&
+    (!st || (st === "__region" ? o.states.length === 0 : o.states.includes(st))) &&
     (!l || o.lakes.includes(l)) &&
     (!q || (o.name + " " + o.focus.join(" ") + " " + o.asking_for).toLowerCase().includes(q))
   );

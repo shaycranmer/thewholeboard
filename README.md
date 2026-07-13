@@ -4,7 +4,7 @@
 
 Twenty-two million pounds of plastic enter the Great Lakes every year. So do two hundred organizations' worth of response, spread across eight states, two countries, and tribal nations, each holding a piece of the picture no one else has. A global water crisis is just nested local water crises, and the people working them deserve to see the whole board they are part of. This site exists to help with that: to turn knowledge the field carries in its heads into public infrastructure that survives turnover, travels to newcomers, and can be laid on a decision-maker's desk.
 
-**Live site:** https://shaycranmer.github.io/thewholeboard/ (custom domain thewholeboard.org to follow)
+**Live site:** https://thewholeboard.org
 
 ## What's here
 
