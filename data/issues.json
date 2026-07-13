@@ -16,5 +16,11 @@
     "description": "Planned lens aligned with regional research priorities.",
     "accent": "#5B7A99",
     "status": "planned"
+  },
+  "great-lakes-protection": {
+    "name": "Great Lakes Protection (coalition roster)",
+    "description": "The wider ecosystem the plastics work lives inside: member organizations of the Healing Our Waters-Great Lakes Coalition, listed at roster depth from the coalition's public membership list.",
+    "accent": "#D9A441",
+    "status": "active"
   }
 }

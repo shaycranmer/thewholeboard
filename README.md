@@ -8,7 +8,7 @@ Twenty-two million pounds of plastic enter the Great Lakes every year. So do two
 
 ## What's here
 
-- **The Map**: 64 verified organizations in Version 1, representing a wider 200+ organization ecosystem, filterable by type, lake, and focus, with what each is asking for
+- **The Map**: 255 organizations (64 verified for plastics work + the 191-member Healing Our Waters coalition roster), filterable by type, lake, and focus
 - **What's Working**: measurable wins with the playbooks that made them happen
 - **Open Water**: unclaimed work, framed as invitations: research questions, policy openings, coordination gaps
 - **The Report**: *22 Million Pounds: Mapping the Response to Plastic Pollution in the Great Lakes*, the full narrative synthesis
@@ -43,4 +43,4 @@ then open http://localhost:8000. (On GitHub Pages it just works.)
 
 ## Version 1 scope, stated plainly
 
-The dataset holds **64 verified records** representing a wider ecosystem of 200+ organizations: 14 profiled in depth, 49 listed with core details from public sources, 1 roster-level entry. Every entry displays its depth tier, and every organization can correct or deepen its own record (see the corrections route on the How We Know This page). Version 2 grows the roster from coalition membership lists, incorporates needs-assessment responses from the field, and adds the Canadian provincial layer and the cross-dataset analyses described in the report's Section 6.
+The dataset holds **255 records**: 64 verified for plastic-pollution work (14 profiled in depth, 49 listed with core details, 1 roster-level) plus **191 roster-tier entries** poured from the Healing Our Waters coalition's public membership list on July 12, 2026, after coalition staff pointed us to it in correspondence. The field answered, and the map grew within a day; that loop is the method. Every entry displays its depth tier, and every organization can correct or deepen its own record (see the corrections route on the How We Know This page). Version 2 deepens roster entries as organizations respond, incorporates needs-assessment responses from the field, and adds the Canadian provincial layer and the cross-dataset analyses described in the report's Section 6.

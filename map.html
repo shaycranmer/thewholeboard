@@ -21,7 +21,7 @@
 </nav>
 
 <h1 class="page-title">Who's near you, and who you should probably know</h1>
-<p class="page-job">The organizations working on Great Lakes plastic pollution, 64 verified records in Version 1: what they do, and what they're asking for. Click a pebble.</p>
+<p class="page-job">The Great Lakes protection ecosystem, seen through the plastics lens: 64 records verified for plastic-pollution work, alongside 191 member organizations of the Healing Our Waters coalition at roster depth. Click a pebble.</p>
 
 <div class="filters" role="search" aria-label="Filter organizations">
   <select id="f-type" aria-label="Filter by organization type">
@@ -111,7 +111,7 @@ function filtered() {
 
 function render() {
   const list = filtered();
-  document.getElementById("count").textContent = list.length + " of " + ORGS.length + " verified organizations";
+  document.getElementById("count").textContent = list.length + " of " + ORGS.length + " organizations";
   collapseFan();
   markers.forEach(m => m.remove()); markers = [];
   // Group orgs sharing a city; singles render as pebbles, groups as hub pebbles
@@ -152,7 +152,7 @@ function render() {
       `<div class="meet" style="color:${TYPE_COLORS[o.type]}">${escapeHtml(o.type)} · ${escapeHtml(o.base)}${depthTag}</div>` +
       `<h3><span class="dot" style="background:${TYPE_COLORS[o.type]}"></span>${escapeHtml(o.name)}</h3>` +
       `<div class="body"><b>Asking for:</b> ${escapeHtml(o.asking_for || "No public ask on record")}<br>` +
-      `<b>Focus:</b> ${o.focus.map(escapeHtml).join(", ")} · <a href="${encodeURI(o.url)}" target="_blank" rel="noopener" style="color:var(--glass)">site ↗</a> </div>`;
+      `<b>Focus:</b> ${o.focus.map(escapeHtml).join(", ")}${o.url ? ` · <a href="${encodeURI(o.url)}" target="_blank" rel="noopener" style="color:var(--glass)">site ↗</a>` : ""} </div>`;
     o.source_ids.forEach(id => card.querySelector(".body").appendChild(chipEl(SOURCES, id)));
     wrap.appendChild(card);
   });

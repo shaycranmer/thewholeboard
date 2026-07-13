@@ -4,14 +4,31 @@
     "name": "Alliance for the Great Lakes",
     "type": "nonprofit",
     "base": "Chicago, IL",
-    "states": ["IL"],
-    "lakes": ["Michigan", "Erie", "Ontario", "Huron", "Superior"],
-    "lat": 41.8832, "lng": -87.6324,
-    "issues": ["plastics"],
-    "focus": ["community-science", "policy-advocacy", "cleanup"],
+    "states": [
+      "IL"
+    ],
+    "lakes": [
+      "Michigan",
+      "Erie",
+      "Ontario",
+      "Huron",
+      "Superior"
+    ],
+    "lat": 41.8832,
+    "lng": -87.6324,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "community-science",
+      "policy-advocacy",
+      "cleanup"
+    ],
     "asking_for": "EPR; single-use phase-outs; preemption repeal; sustained GLRI funding",
     "url": "https://greatlakes.org",
-    "source_ids": ["src-adopt-a-beach"],
+    "source_ids": [
+      "src-adopt-a-beach"
+    ],
     "depth": "profiled"
   },
   {
@@ -19,14 +36,29 @@
     "name": "Ecology Center",
     "type": "nonprofit",
     "base": "Ann Arbor, MI",
-    "states": ["MI"],
-    "lakes": ["Michigan", "Huron", "Erie"],
-    "lat": 42.2808, "lng": -83.7430,
-    "issues": ["plastics"],
-    "focus": ["microplastic-policy", "EPR-advocacy", "toxics"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "lat": 42.2808,
+    "lng": -83.743,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "microplastic-policy",
+      "EPR-advocacy",
+      "toxics"
+    ],
     "asking_for": "Chemical of Mutual Concern designation; EPR; MI preemption repeal",
     "url": "https://www.ecocenter.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "profiled"
   },
   {
@@ -35,13 +67,27 @@
     "type": "nonprofit",
     "base": "Toronto, ON",
     "states": [],
-    "lakes": ["Ontario", "Erie", "Huron", "Michigan", "Superior"],
-    "lat": 43.6532, "lng": -79.3832,
-    "issues": ["plastics"],
-    "focus": ["cleanup-technology", "binational-coordination"],
+    "lakes": [
+      "Ontario",
+      "Erie",
+      "Huron",
+      "Michigan",
+      "Superior"
+    ],
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "cleanup-technology",
+      "binational-coordination"
+    ],
     "asking_for": "Partner organizations for in-water cleanup deployment",
     "url": "https://greatlakesplasticcleanup.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "profiled"
   },
   {
@@ -49,14 +95,32 @@
     "name": "Great Lakes Indian Fish & Wildlife Commission (GLIFWC)",
     "type": "tribal",
     "base": "Odanah, WI",
-    "states": ["WI", "MI", "MN"],
-    "lakes": ["Superior", "Michigan", "Huron"],
-    "lat": 46.6083, "lng": -90.6960,
-    "issues": ["plastics", "invasive-species"],
-    "focus": ["treaty-rights", "TEK-monitoring", "co-management"],
+    "states": [
+      "WI",
+      "MI",
+      "MN"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron"
+    ],
+    "lat": 46.6083,
+    "lng": -90.696,
+    "issues": [
+      "plastics",
+      "invasive-species"
+    ],
+    "focus": [
+      "treaty-rights",
+      "TEK-monitoring",
+      "co-management"
+    ],
     "asking_for": "Co-management authority, not consultation; tribal governments at the table",
     "url": "https://glifwc.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "profiled"
   },
   {
@@ -64,14 +128,27 @@
     "name": "Rochester Institute of Technology (Hoffman Lab)",
     "type": "academic",
     "base": "Rochester, NY",
-    "states": ["NY"],
-    "lakes": ["Ontario"],
-    "lat": 43.0846, "lng": -77.6743,
-    "issues": ["plastics"],
-    "focus": ["loading-estimates", "particle-modeling", "human-health"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Ontario"
+    ],
+    "lat": 43.0846,
+    "lng": -77.6743,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "loading-estimates",
+      "particle-modeling",
+      "human-health"
+    ],
     "asking_for": "",
     "url": "https://www.rit.edu/news/researchers-study-plastic-pollution-great-lakes",
-    "source_ids": ["src-rit-hoffman"],
+    "source_ids": [
+      "src-rit-hoffman"
+    ],
     "depth": "profiled"
   },
   {
@@ -79,14 +156,27 @@
     "name": "Wayne State University (AI Microplastic Source Library)",
     "type": "academic",
     "base": "Detroit, MI",
-    "states": ["MI"],
-    "lakes": ["Erie", "Huron"],
-    "lat": 42.3574, "lng": -83.0700,
-    "issues": ["plastics"],
-    "focus": ["source-attribution", "open-source-AI"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Erie",
+      "Huron"
+    ],
+    "lat": 42.3574,
+    "lng": -83.07,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "source-attribution",
+      "open-source-AI"
+    ],
     "asking_for": "Practitioner partners for findings distribution",
     "url": "https://glpf.org",
-    "source_ids": ["src-wayne-state"],
+    "source_ids": [
+      "src-wayne-state"
+    ],
     "depth": "profiled"
   },
   {
@@ -94,14 +184,31 @@
     "name": "EPA Great Lakes National Program Office",
     "type": "federal",
     "base": "Chicago, IL",
-    "states": ["IL"],
-    "lakes": ["Michigan", "Erie", "Ontario", "Huron", "Superior"],
-    "lat": 41.8789, "lng": -87.6359,
-    "issues": ["plastics"],
-    "focus": ["binational-coordination", "monitoring", "GLENDA-database"],
+    "states": [
+      "IL"
+    ],
+    "lakes": [
+      "Michigan",
+      "Erie",
+      "Ontario",
+      "Huron",
+      "Superior"
+    ],
+    "lat": 41.8789,
+    "lng": -87.6359,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "binational-coordination",
+      "monitoring",
+      "GLENDA-database"
+    ],
     "asking_for": "",
     "url": "https://www.epa.gov/great-lakes-funding/great-lakes-restoration-initiative-glri",
-    "source_ids": ["src-glri-fy26"],
+    "source_ids": [
+      "src-glri-fy26"
+    ],
     "depth": "profiled"
   },
   {
@@ -109,14 +216,27 @@
     "name": "Shedd Aquarium",
     "type": "nonprofit",
     "base": "Chicago, IL",
-    "states": ["IL"],
-    "lakes": ["Michigan"],
-    "lat": 41.8676, "lng": -87.6140,
-    "issues": ["plastics"],
-    "focus": ["education", "cleanup", "fish-research"],
+    "states": [
+      "IL"
+    ],
+    "lakes": [
+      "Michigan"
+    ],
+    "lat": 41.8676,
+    "lng": -87.614,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "education",
+      "cleanup",
+      "fish-research"
+    ],
     "asking_for": "Aquarium coalition advocacy partners",
     "url": "https://www.sheddaquarium.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "profiled"
   },
   {
@@ -125,12 +245,26 @@
     "type": "federal",
     "base": "Washington, DC / Ottawa, ON",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["binational-governance", "GLWQA-oversight", "science-advisory"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "binational-governance",
+      "GLWQA-oversight",
+      "science-advisory"
+    ],
     "asking_for": "Adoption of the 2024 Microplastics Report: monitoring SOPs, risk framework, Chemical of Mutual Concern designation",
     "url": "https://ijc.org",
-    "source_ids": ["src-ijc-2024"],
+    "source_ids": [
+      "src-ijc-2024"
+    ],
     "depth": "profiled"
   },
   {
@@ -138,14 +272,31 @@
     "name": "NOAA Great Lakes Environmental Research Laboratory (GLERL)",
     "type": "federal",
     "base": "Ann Arbor, MI",
-    "states": ["MI"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 42.2400, "lng": -83.7130,
-    "issues": ["plastics"],
-    "focus": ["research", "monitoring", "lake-dynamics"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.24,
+    "lng": -83.713,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "research",
+      "monitoring",
+      "lake-dynamics"
+    ],
     "asking_for": "",
     "url": "https://www.glerl.noaa.gov",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -154,12 +305,26 @@
     "type": "federal",
     "base": "Silver Spring, MD",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["marine-debris", "microplastics-database", "circular-economy"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "marine-debris",
+      "microplastics-database",
+      "circular-economy"
+    ],
     "asking_for": "",
     "url": "https://marinedebris.noaa.gov",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -168,12 +333,26 @@
     "type": "federal",
     "base": "Reston, VA",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["tributary-monitoring", "microplastics-data", "open-data"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "tributary-monitoring",
+      "microplastics-data",
+      "open-data"
+    ],
     "asking_for": "",
     "url": "https://www.usgs.gov",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -181,13 +360,30 @@
     "name": "National Park Service, Great Lakes units",
     "type": "federal",
     "base": "Great Lakes basin",
-    "states": ["MI", "WI", "IN", "OH"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie"],
-    "issues": ["plastics"],
-    "focus": ["beach-monitoring", "shoreline-stewardship"],
+    "states": [
+      "MI",
+      "WI",
+      "IN",
+      "OH"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "beach-monitoring",
+      "shoreline-stewardship"
+    ],
     "asking_for": "",
     "url": "https://www.nps.gov",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -195,14 +391,30 @@
     "name": "Michigan EGLE, Office of the Great Lakes",
     "type": "state",
     "base": "Lansing, MI",
-    "states": ["MI"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie"],
-    "lat": 42.7325, "lng": -84.5555,
-    "issues": ["plastics"],
-    "focus": ["state-regulation", "monitoring", "research-funding"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "lat": 42.7325,
+    "lng": -84.5555,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-regulation",
+      "monitoring",
+      "research-funding"
+    ],
     "asking_for": "",
     "url": "https://www.michigan.gov/egle",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -210,14 +422,27 @@
     "name": "Ohio Lake Erie Commission",
     "type": "state",
     "base": "Columbus, OH",
-    "states": ["OH"],
-    "lakes": ["Erie"],
-    "lat": 39.9612, "lng": -82.9988,
-    "issues": ["plastics"],
-    "focus": ["state-coordination", "Lake-Erie-restoration", "H2Ohio"],
+    "states": [
+      "OH"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 39.9612,
+    "lng": -82.9988,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-coordination",
+      "Lake-Erie-restoration",
+      "H2Ohio"
+    ],
     "asking_for": "",
     "url": "https://lakeerie.ohio.gov",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -225,14 +450,28 @@
     "name": "Wisconsin Department of Natural Resources",
     "type": "state",
     "base": "Madison, WI",
-    "states": ["WI"],
-    "lakes": ["Superior", "Michigan"],
-    "lat": 43.0731, "lng": -89.4012,
-    "issues": ["plastics"],
-    "focus": ["beach-monitoring", "state-regulation", "SWIMS-database"],
+    "states": [
+      "WI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan"
+    ],
+    "lat": 43.0731,
+    "lng": -89.4012,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "beach-monitoring",
+      "state-regulation",
+      "SWIMS-database"
+    ],
     "asking_for": "",
     "url": "https://dnr.wisconsin.gov",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -240,14 +479,26 @@
     "name": "Indiana IDEM, Lake Michigan Programs",
     "type": "state",
     "base": "Indianapolis, IN",
-    "states": ["IN"],
-    "lakes": ["Michigan"],
-    "lat": 39.7684, "lng": -86.1581,
-    "issues": ["plastics"],
-    "focus": ["beach-monitoring", "state-regulation"],
+    "states": [
+      "IN"
+    ],
+    "lakes": [
+      "Michigan"
+    ],
+    "lat": 39.7684,
+    "lng": -86.1581,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "beach-monitoring",
+      "state-regulation"
+    ],
     "asking_for": "",
     "url": "https://www.in.gov/idem",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -255,14 +506,26 @@
     "name": "Illinois EPA, Lake Michigan monitoring",
     "type": "state",
     "base": "Springfield, IL",
-    "states": ["IL"],
-    "lakes": ["Michigan"],
-    "lat": 39.7817, "lng": -89.6501,
-    "issues": ["plastics"],
-    "focus": ["state-regulation", "monitoring"],
+    "states": [
+      "IL"
+    ],
+    "lakes": [
+      "Michigan"
+    ],
+    "lat": 39.7817,
+    "lng": -89.6501,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-regulation",
+      "monitoring"
+    ],
     "asking_for": "",
     "url": "https://epa.illinois.gov",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -270,14 +533,28 @@
     "name": "New York State Department of Environmental Conservation",
     "type": "state",
     "base": "Albany, NY",
-    "states": ["NY"],
-    "lakes": ["Erie", "Ontario"],
-    "lat": 42.6526, "lng": -73.7562,
-    "issues": ["plastics"],
-    "focus": ["state-regulation", "bag-ban", "foam-ban"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.6526,
+    "lng": -73.7562,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-regulation",
+      "bag-ban",
+      "foam-ban"
+    ],
     "asking_for": "",
     "url": "https://dec.ny.gov",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -285,14 +562,26 @@
     "name": "Minnesota Department of Natural Resources",
     "type": "state",
     "base": "St. Paul, MN",
-    "states": ["MN"],
-    "lakes": ["Superior"],
-    "lat": 44.9537, "lng": -93.0900,
-    "issues": ["plastics"],
-    "focus": ["North-Shore-stewardship", "state-regulation"],
+    "states": [
+      "MN"
+    ],
+    "lakes": [
+      "Superior"
+    ],
+    "lat": 44.9537,
+    "lng": -93.09,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "North-Shore-stewardship",
+      "state-regulation"
+    ],
     "asking_for": "",
     "url": "https://www.dnr.state.mn.us",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -300,14 +589,26 @@
     "name": "Pennsylvania DEP, Lake Erie",
     "type": "state",
     "base": "Harrisburg, PA",
-    "states": ["PA"],
-    "lakes": ["Erie"],
-    "lat": 40.2732, "lng": -76.8867,
-    "issues": ["plastics"],
-    "focus": ["state-regulation", "Presque-Isle-shoreline"],
+    "states": [
+      "PA"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 40.2732,
+    "lng": -76.8867,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-regulation",
+      "Presque-Isle-shoreline"
+    ],
     "asking_for": "",
     "url": "https://www.dep.pa.gov",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -315,13 +616,25 @@
     "name": "Great Lakes Inter-Tribal Council (GLITC)",
     "type": "tribal",
     "base": "Lac du Flambeau, WI",
-    "states": ["WI"],
-    "lakes": ["Superior", "Michigan"],
-    "issues": ["plastics"],
-    "focus": ["tribal-coordination", "environmental-health"],
+    "states": [
+      "WI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "tribal-coordination",
+      "environmental-health"
+    ],
     "asking_for": "",
     "url": "https://www.glitc.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -329,14 +642,27 @@
     "name": "1854 Treaty Authority",
     "type": "tribal",
     "base": "Duluth, MN",
-    "states": ["MN"],
-    "lakes": ["Superior"],
-    "lat": 46.7867, "lng": -92.1005,
-    "issues": ["plastics"],
-    "focus": ["treaty-rights", "ceded-territory-monitoring", "TEK"],
+    "states": [
+      "MN"
+    ],
+    "lakes": [
+      "Superior"
+    ],
+    "lat": 46.7867,
+    "lng": -92.1005,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "treaty-rights",
+      "ceded-territory-monitoring",
+      "TEK"
+    ],
     "asking_for": "",
     "url": "https://www.1854treatyauthority.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -345,12 +671,23 @@
     "type": "tribal",
     "base": "Six Nations of the Grand River, ON",
     "states": [],
-    "lakes": ["Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["Indigenous-data-sovereignty", "community-monitoring", "TEK"],
+    "lakes": [
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "Indigenous-data-sovereignty",
+      "community-monitoring",
+      "TEK"
+    ],
     "asking_for": "Indigenous-owned data infrastructure: own protocols, own metrics, own storage",
     "url": "https://ohneganos.com",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -359,13 +696,28 @@
     "type": "coordination",
     "base": "Ann Arbor, MI",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 42.2681, "lng": -83.7312,
-    "issues": ["plastics"],
-    "focus": ["interstate-compact", "policy", "research-coordination"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.2681,
+    "lng": -83.7312,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "interstate-compact",
+      "policy",
+      "research-coordination"
+    ],
     "asking_for": "",
     "url": "https://www.glc.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "profiled"
   },
   {
@@ -374,12 +726,25 @@
     "type": "coordination",
     "base": "Chicago, IL",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["intergovernmental", "economic-and-environmental-policy"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "intergovernmental",
+      "economic-and-environmental-policy"
+    ],
     "asking_for": "",
     "url": "https://gsgp.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -388,12 +753,26 @@
     "type": "coordination",
     "base": "Toronto, ON / Washington, DC",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["binational-network", "circular-economy", "convening"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "binational-network",
+      "circular-economy",
+      "convening"
+    ],
     "asking_for": "",
     "url": "https://councilgreatlakesregion.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -402,13 +781,29 @@
     "type": "coordination",
     "base": "Ann Arbor, MI",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 42.2790, "lng": -83.7360,
-    "issues": ["plastics", "invasive-species"],
-    "focus": ["fishery-management", "sea-lamprey-control", "binational"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.279,
+    "lng": -83.736,
+    "issues": [
+      "plastics",
+      "invasive-species"
+    ],
+    "focus": [
+      "fishery-management",
+      "sea-lamprey-control",
+      "binational"
+    ],
     "asking_for": "",
     "url": "https://www.glfc.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -417,13 +812,28 @@
     "type": "nonprofit",
     "base": "Toronto, ON",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 43.6532, "lng": -79.3832,
-    "issues": ["plastics"],
-    "focus": ["circular-economy", "zero-plastic-waste", "recycling"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "circular-economy",
+      "zero-plastic-waste",
+      "recycling"
+    ],
     "asking_for": "End litter entering the watershed; accelerate recycling; policy change",
     "url": "https://councilgreatlakesregion.org/circular-great-lakes",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "profiled"
   },
   {
@@ -432,13 +842,28 @@
     "type": "coordination",
     "base": "Ann Arbor, MI / Washington, DC",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 42.2808, "lng": -83.7430,
-    "issues": ["plastics"],
-    "focus": ["advocacy-coalition", "GLRI-funding", "member-network"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.2808,
+    "lng": -83.743,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "advocacy-coalition",
+      "GLRI-funding",
+      "member-network"
+    ],
     "asking_for": "Sustained federal Great Lakes restoration funding on behalf of 200+ member organizations",
     "url": "https://www.healthylakes.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "profiled"
   },
   {
@@ -447,12 +872,25 @@
     "type": "nonprofit",
     "base": "Bennington, VT",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["federal-legislation", "plastic-production-policy"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "federal-legislation",
+      "plastic-production-policy"
+    ],
     "asking_for": "Break Free From Plastic Pollution Act",
     "url": "https://www.beyondplastics.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -460,13 +898,33 @@
     "name": "Surfrider Foundation, Great Lakes chapters",
     "type": "nonprofit",
     "base": "Great Lakes basin",
-    "states": ["MI", "WI", "IL", "OH", "NY"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["cleanup", "federal-legislation", "beach-advocacy"],
+    "states": [
+      "MI",
+      "WI",
+      "IL",
+      "OH",
+      "NY"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "cleanup",
+      "federal-legislation",
+      "beach-advocacy"
+    ],
     "asking_for": "Plastic Pellet Free Waters Act",
     "url": "https://www.surfrider.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -475,12 +933,25 @@
     "type": "nonprofit",
     "base": "Denver, CO / Boston, MA",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["microplastic-policy", "federal-advocacy"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "microplastic-policy",
+      "federal-advocacy"
+    ],
     "asking_for": "Federal microplastic regulation",
     "url": "https://environmentamerica.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -488,14 +959,29 @@
     "name": "Michigan Environmental Council",
     "type": "nonprofit",
     "base": "Lansing, MI",
-    "states": ["MI"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie"],
-    "lat": 42.7325, "lng": -84.5555,
-    "issues": ["plastics"],
-    "focus": ["state-legislation", "coalition"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "lat": 42.7325,
+    "lng": -84.5555,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-legislation",
+      "coalition"
+    ],
     "asking_for": "Michigan microplastics legislation",
     "url": "https://www.environmentalcouncil.org",
-    "source_ids": ["src-policy-landscape"],
+    "source_ids": [
+      "src-policy-landscape"
+    ],
     "depth": "listed"
   },
   {
@@ -503,14 +989,27 @@
     "name": "For Love of Water (FLOW)",
     "type": "nonprofit",
     "base": "Traverse City, MI",
-    "states": ["MI"],
-    "lakes": ["Michigan", "Huron"],
-    "lat": 44.7631, "lng": -85.6206,
-    "issues": ["plastics"],
-    "focus": ["public-trust-law", "water-policy"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Michigan",
+      "Huron"
+    ],
+    "lat": 44.7631,
+    "lng": -85.6206,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "public-trust-law",
+      "water-policy"
+    ],
     "asking_for": "",
     "url": "https://forloveofwater.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -518,14 +1017,29 @@
     "name": "Great Lakes Environmental Law Center",
     "type": "nonprofit",
     "base": "Detroit, MI",
-    "states": ["MI"],
-    "lakes": ["Michigan", "Huron", "Erie"],
-    "lat": 42.3314, "lng": -83.0458,
-    "issues": ["plastics"],
-    "focus": ["environmental-justice", "enforcement", "legal-advocacy"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "lat": 42.3314,
+    "lng": -83.0458,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "environmental-justice",
+      "enforcement",
+      "legal-advocacy"
+    ],
     "asking_for": "",
     "url": "https://www.glelc.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -533,14 +1047,31 @@
     "name": "Environmental Law & Policy Center (ELPC)",
     "type": "nonprofit",
     "base": "Chicago, IL",
-    "states": ["IL"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 41.8781, "lng": -87.6298,
-    "issues": ["plastics"],
-    "focus": ["litigation", "GLRI-advocacy", "policy"],
+    "states": [
+      "IL"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "litigation",
+      "GLRI-advocacy",
+      "policy"
+    ],
     "asking_for": "Sustained GLRI funding",
     "url": "https://elpc.org",
-    "source_ids": ["src-glri-fy26"],
+    "source_ids": [
+      "src-glri-fy26"
+    ],
     "depth": "listed"
   },
   {
@@ -549,12 +1080,25 @@
     "type": "nonprofit",
     "base": "Great Lakes basin",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["habitat-protection", "restoration"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "habitat-protection",
+      "restoration"
+    ],
     "asking_for": "",
     "url": "https://www.nature.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -562,14 +1106,27 @@
     "name": "Tip of the Mitt Watershed Council",
     "type": "nonprofit",
     "base": "Petoskey, MI",
-    "states": ["MI"],
-    "lakes": ["Michigan", "Huron"],
-    "lat": 45.3733, "lng": -84.9553,
-    "issues": ["plastics"],
-    "focus": ["watershed-protection", "community-monitoring"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Michigan",
+      "Huron"
+    ],
+    "lat": 45.3733,
+    "lng": -84.9553,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "watershed-protection",
+      "community-monitoring"
+    ],
     "asking_for": "",
     "url": "https://www.watershedcouncil.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -577,14 +1134,27 @@
     "name": "Huron River Watershed Council",
     "type": "nonprofit",
     "base": "Ann Arbor, MI",
-    "states": ["MI"],
-    "lakes": ["Erie"],
-    "lat": 42.2808, "lng": -83.7430,
-    "issues": ["plastics"],
-    "focus": ["watershed-monitoring", "community-science", "source-attribution-partner"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 42.2808,
+    "lng": -83.743,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "watershed-monitoring",
+      "community-science",
+      "source-attribution-partner"
+    ],
     "asking_for": "",
     "url": "https://www.hrwc.org",
-    "source_ids": ["src-wayne-state"],
+    "source_ids": [
+      "src-wayne-state"
+    ],
     "depth": "listed"
   },
   {
@@ -592,14 +1162,27 @@
     "name": "Cleveland Water Alliance",
     "type": "nonprofit",
     "base": "Cleveland, OH",
-    "states": ["OH"],
-    "lakes": ["Erie"],
-    "lat": 41.4993, "lng": -81.6944,
-    "issues": ["plastics"],
-    "focus": ["smart-lake", "sensor-infrastructure", "data-sharing"],
+    "states": [
+      "OH"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 41.4993,
+    "lng": -81.6944,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "smart-lake",
+      "sensor-infrastructure",
+      "data-sharing"
+    ],
     "asking_for": "",
     "url": "https://clevelandwateralliance.org",
-    "source_ids": ["src-wayne-state"],
+    "source_ids": [
+      "src-wayne-state"
+    ],
     "depth": "listed"
   },
   {
@@ -607,14 +1190,28 @@
     "name": "Buffalo Niagara Waterkeeper",
     "type": "nonprofit",
     "base": "Buffalo, NY",
-    "states": ["NY"],
-    "lakes": ["Erie", "Ontario"],
-    "lat": 42.8864, "lng": -78.8784,
-    "issues": ["plastics"],
-    "focus": ["watershed-restoration", "community-monitoring", "source-attribution-partner"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.8864,
+    "lng": -78.8784,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "watershed-restoration",
+      "community-monitoring",
+      "source-attribution-partner"
+    ],
     "asking_for": "",
     "url": "https://bnwaterkeeper.org",
-    "source_ids": ["src-wayne-state"],
+    "source_ids": [
+      "src-wayne-state"
+    ],
     "depth": "listed"
   },
   {
@@ -622,14 +1219,26 @@
     "name": "Save the Dunes",
     "type": "nonprofit",
     "base": "Michigan City, IN",
-    "states": ["IN"],
-    "lakes": ["Michigan"],
-    "lat": 41.7075, "lng": -86.8950,
-    "issues": ["plastics"],
-    "focus": ["shoreline-protection", "community-advocacy"],
+    "states": [
+      "IN"
+    ],
+    "lakes": [
+      "Michigan"
+    ],
+    "lat": 41.7075,
+    "lng": -86.895,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "shoreline-protection",
+      "community-advocacy"
+    ],
     "asking_for": "",
     "url": "https://savedunes.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -637,14 +1246,29 @@
     "name": "Sierra Club (Michigan Chapter)",
     "type": "nonprofit",
     "base": "Lansing, MI",
-    "states": ["MI"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie"],
-    "lat": 42.7325, "lng": -84.5555,
-    "issues": ["plastics"],
-    "focus": ["advocacy", "grassroots-organizing"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "lat": 42.7325,
+    "lng": -84.5555,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "advocacy",
+      "grassroots-organizing"
+    ],
     "asking_for": "",
     "url": "https://www.sierraclub.org/michigan",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -652,14 +1276,29 @@
     "name": "Michigan League of Conservation Voters",
     "type": "nonprofit",
     "base": "Ann Arbor, MI",
-    "states": ["MI"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie"],
-    "lat": 42.2808, "lng": -83.7430,
-    "issues": ["plastics"],
-    "focus": ["electoral-advocacy", "conservation-policy"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie"
+    ],
+    "lat": 42.2808,
+    "lng": -83.743,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "electoral-advocacy",
+      "conservation-policy"
+    ],
     "asking_for": "",
     "url": "https://michiganlcv.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -667,14 +1306,26 @@
     "name": "Minnesota Environmental Partnership",
     "type": "nonprofit",
     "base": "St. Paul, MN",
-    "states": ["MN"],
-    "lakes": ["Superior"],
-    "lat": 44.9537, "lng": -93.0900,
-    "issues": ["plastics"],
-    "focus": ["coalition", "conservation-advocacy"],
+    "states": [
+      "MN"
+    ],
+    "lakes": [
+      "Superior"
+    ],
+    "lat": 44.9537,
+    "lng": -93.09,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "coalition",
+      "conservation-advocacy"
+    ],
     "asking_for": "",
     "url": "https://www.mepartnership.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -682,13 +1333,25 @@
     "name": "Citizens Campaign for the Environment",
     "type": "nonprofit",
     "base": "Farmingdale, NY",
-    "states": ["NY"],
-    "lakes": ["Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["grassroots-advocacy", "clean-water-policy"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "grassroots-advocacy",
+      "clean-water-policy"
+    ],
     "asking_for": "",
     "url": "https://www.citizenscampaign.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -696,13 +1359,25 @@
     "name": "National Audubon Society (New York)",
     "type": "nonprofit",
     "base": "New York, NY",
-    "states": ["NY"],
-    "lakes": ["Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["habitat-conservation", "advocacy"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "habitat-conservation",
+      "advocacy"
+    ],
     "asking_for": "",
     "url": "https://ny.audubon.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -710,14 +1385,26 @@
     "name": "Ohio Environmental Council",
     "type": "nonprofit",
     "base": "Columbus, OH",
-    "states": ["OH"],
-    "lakes": ["Erie"],
-    "lat": 39.9612, "lng": -82.9988,
-    "issues": ["plastics"],
-    "focus": ["state-policy", "Lake-Erie-advocacy"],
+    "states": [
+      "OH"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 39.9612,
+    "lng": -82.9988,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-policy",
+      "Lake-Erie-advocacy"
+    ],
     "asking_for": "",
     "url": "https://theoec.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -725,14 +1412,26 @@
     "name": "Junction Coalition",
     "type": "nonprofit",
     "base": "Toledo, OH",
-    "states": ["OH"],
-    "lakes": ["Erie"],
-    "lat": 41.6639, "lng": -83.5552,
-    "issues": ["plastics"],
-    "focus": ["environmental-justice", "community-organizing"],
+    "states": [
+      "OH"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 41.6639,
+    "lng": -83.5552,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "environmental-justice",
+      "community-organizing"
+    ],
     "asking_for": "",
     "url": "https://www.healthylakes.org/in-your-state",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "roster"
   },
   {
@@ -740,14 +1439,26 @@
     "name": "PennFuture",
     "type": "nonprofit",
     "base": "Erie, PA",
-    "states": ["PA"],
-    "lakes": ["Erie"],
-    "lat": 42.1292, "lng": -80.0851,
-    "issues": ["plastics"],
-    "focus": ["state-policy", "clean-water-advocacy"],
+    "states": [
+      "PA"
+    ],
+    "lakes": [
+      "Erie"
+    ],
+    "lat": 42.1292,
+    "lng": -80.0851,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-policy",
+      "clean-water-advocacy"
+    ],
     "asking_for": "",
     "url": "https://www.pennfuture.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -755,14 +1466,26 @@
     "name": "Milwaukee Water Commons",
     "type": "nonprofit",
     "base": "Milwaukee, WI",
-    "states": ["WI"],
-    "lakes": ["Michigan"],
-    "lat": 43.0389, "lng": -87.9065,
-    "issues": ["plastics"],
-    "focus": ["community-water-stewardship", "equity"],
+    "states": [
+      "WI"
+    ],
+    "lakes": [
+      "Michigan"
+    ],
+    "lat": 43.0389,
+    "lng": -87.9065,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "community-water-stewardship",
+      "equity"
+    ],
     "asking_for": "",
     "url": "https://www.milwaukeewatercommons.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -770,14 +1493,28 @@
     "name": "Clean Wisconsin",
     "type": "nonprofit",
     "base": "Madison, WI",
-    "states": ["WI"],
-    "lakes": ["Superior", "Michigan"],
-    "lat": 43.0731, "lng": -89.4012,
-    "issues": ["plastics"],
-    "focus": ["state-policy", "water-advocacy", "litigation"],
+    "states": [
+      "WI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan"
+    ],
+    "lat": 43.0731,
+    "lng": -89.4012,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "state-policy",
+      "water-advocacy",
+      "litigation"
+    ],
     "asking_for": "",
     "url": "https://www.cleanwisconsin.org",
-    "source_ids": ["src-how-coalition"],
+    "source_ids": [
+      "src-how-coalition"
+    ],
     "depth": "listed"
   },
   {
@@ -786,12 +1523,26 @@
     "type": "nonprofit",
     "base": "Los Angeles, CA",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["plastic-research", "microbead-campaign", "advocacy"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "plastic-research",
+      "microbead-campaign",
+      "advocacy"
+    ],
     "asking_for": "",
     "url": "https://www.5gyres.org",
-    "source_ids": ["src-microbead-act"],
+    "source_ids": [
+      "src-microbead-act"
+    ],
     "depth": "listed"
   },
   {
@@ -800,12 +1551,25 @@
     "type": "nonprofit",
     "base": "Washington, DC",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["global-cleanup-database", "marine-debris"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "global-cleanup-database",
+      "marine-debris"
+    ],
     "asking_for": "",
     "url": "https://oceanconservancy.org",
-    "source_ids": ["src-adopt-a-beach"],
+    "source_ids": [
+      "src-adopt-a-beach"
+    ],
     "depth": "listed"
   },
   {
@@ -814,13 +1578,25 @@
     "type": "academic",
     "base": "Toronto, ON",
     "states": [],
-    "lakes": ["Ontario", "Erie"],
-    "lat": 43.6629, "lng": -79.3957,
-    "issues": ["plastics"],
-    "focus": ["ecological-risk", "fish-sampling", "microplastic-thresholds"],
+    "lakes": [
+      "Ontario",
+      "Erie"
+    ],
+    "lat": 43.6629,
+    "lng": -79.3957,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "ecological-risk",
+      "fish-sampling",
+      "microplastic-thresholds"
+    ],
     "asking_for": "",
     "url": "https://rochmanlab.com",
-    "source_ids": ["src-rochman-lab"],
+    "source_ids": [
+      "src-rochman-lab"
+    ],
     "depth": "profiled"
   },
   {
@@ -828,14 +1604,27 @@
     "name": "Lake Ontario Center for Microplastics and Human Health",
     "type": "academic",
     "base": "Rochester, NY",
-    "states": ["NY"],
-    "lakes": ["Ontario"],
-    "lat": 43.1610, "lng": -77.6109,
-    "issues": ["plastics"],
-    "focus": ["human-health", "climate-plastic-interaction", "microplastics"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Ontario"
+    ],
+    "lat": 43.161,
+    "lng": -77.6109,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "human-health",
+      "climate-plastic-interaction",
+      "microplastics"
+    ],
     "asking_for": "",
     "url": "https://www.rit.edu",
-    "source_ids": ["src-rit-hoffman"],
+    "source_ids": [
+      "src-rit-hoffman"
+    ],
     "depth": "profiled"
   },
   {
@@ -843,14 +1632,31 @@
     "name": "Cooperative Institute for Great Lakes Research (CIGLR)",
     "type": "academic",
     "base": "Ann Arbor, MI",
-    "states": ["MI"],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 42.2790, "lng": -83.7360,
-    "issues": ["plastics"],
-    "focus": ["research-consortium", "NOAA-partnership", "monitoring"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.279,
+    "lng": -83.736,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "research-consortium",
+      "NOAA-partnership",
+      "monitoring"
+    ],
     "asking_for": "",
     "url": "https://ciglr.seas.umich.edu",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -858,14 +1664,26 @@
     "name": "Michigan Tech, Great Lakes Research Center",
     "type": "academic",
     "base": "Houghton, MI",
-    "states": ["MI"],
-    "lakes": ["Superior"],
-    "lat": 47.1211, "lng": -88.5694,
-    "issues": ["plastics"],
-    "focus": ["research", "lake-observation"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Superior"
+    ],
+    "lat": 47.1211,
+    "lng": -88.5694,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "research",
+      "lake-observation"
+    ],
     "asking_for": "",
     "url": "https://www.mtu.edu/greatlakes",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -873,14 +1691,27 @@
     "name": "Central Michigan University, Institute for Great Lakes Research",
     "type": "academic",
     "base": "Mount Pleasant, MI",
-    "states": ["MI"],
-    "lakes": ["Huron", "Michigan"],
-    "lat": 43.5978, "lng": -84.7675,
-    "issues": ["plastics"],
-    "focus": ["research", "freshwater-science"],
+    "states": [
+      "MI"
+    ],
+    "lakes": [
+      "Huron",
+      "Michigan"
+    ],
+    "lat": 43.5978,
+    "lng": -84.7675,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "research",
+      "freshwater-science"
+    ],
     "asking_for": "",
     "url": "https://www.cmich.edu",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -888,14 +1719,27 @@
     "name": "Great Lakes Research Consortium (SUNY)",
     "type": "academic",
     "base": "Syracuse, NY",
-    "states": ["NY"],
-    "lakes": ["Erie", "Ontario"],
-    "lat": 43.0392, "lng": -76.1351,
-    "issues": ["plastics"],
-    "focus": ["research-network", "member-universities"],
+    "states": [
+      "NY"
+    ],
+    "lakes": [
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 43.0392,
+    "lng": -76.1351,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "research-network",
+      "member-universities"
+    ],
     "asking_for": "",
     "url": "https://www.esf.edu/glrc",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -904,13 +1748,24 @@
     "type": "academic",
     "base": "London, ON",
     "states": [],
-    "lakes": ["Erie", "Huron"],
-    "lat": 43.0096, "lng": -81.2737,
-    "issues": ["plastics"],
-    "focus": ["sediment-research", "microplastics"],
+    "lakes": [
+      "Erie",
+      "Huron"
+    ],
+    "lat": 43.0096,
+    "lng": -81.2737,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "sediment-research",
+      "microplastics"
+    ],
     "asking_for": "",
     "url": "https://www.uwo.ca",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -919,12 +1774,26 @@
     "type": "coordination",
     "base": "Toronto, ON",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "issues": ["plastics"],
-    "focus": ["open-data-platform", "community-monitoring", "interoperability"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "open-data-platform",
+      "community-monitoring",
+      "interoperability"
+    ],
     "asking_for": "Monitoring groups to publish water-quality data in a shared open standard",
     "url": "https://datastream.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
   },
   {
@@ -933,13 +1802,4146 @@
     "type": "coordination",
     "base": "Ann Arbor, MI",
     "states": [],
-    "lakes": ["Superior", "Michigan", "Huron", "Erie", "Ontario"],
-    "lat": 42.2790, "lng": -83.7360,
-    "issues": ["plastics"],
-    "focus": ["real-time-data", "buoy-sensors", "observing-system"],
+    "lakes": [
+      "Superior",
+      "Michigan",
+      "Huron",
+      "Erie",
+      "Ontario"
+    ],
+    "lat": 42.279,
+    "lng": -83.736,
+    "issues": [
+      "plastics"
+    ],
+    "focus": [
+      "real-time-data",
+      "buoy-sensors",
+      "observing-system"
+    ],
     "asking_for": "",
     "url": "https://glos.org",
-    "source_ids": ["src-landscape-research"],
+    "source_ids": [
+      "src-landscape-research"
+    ],
     "depth": "listed"
+  },
+  {
+    "id": "org-abiinooji-aki",
+    "name": "Abiinooji-Aki",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-american-rivers",
+    "name": "American Rivers",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-american-sportfishing-association",
+    "name": "American Sportfishing Association",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-beyond-nuclear",
+    "name": "Beyond Nuclear",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-bluegreen-alliance",
+    "name": "BlueGreen Alliance",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-the-conservation-fund",
+    "name": "The Conservation Fund",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-citizens-environmental-coalition",
+    "name": "Citizens' Environmental Coalition",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-county-executives-of-america",
+    "name": "County Executives of America",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-delta-institute",
+    "name": "Delta Institute",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-ducks-unlimited",
+    "name": "Ducks Unlimited",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-elevate",
+    "name": "Elevate",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-faith-in-place",
+    "name": "Faith in Place",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-freshwater-future",
+    "name": "Freshwater Future",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-great-lakes-business-network",
+    "name": "Great Lakes Business Network",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-great-lakes-islands-alliance",
+    "name": "Great Lakes Islands Alliance",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-great-lakes-spirituality-project",
+    "name": "Great Lakes Spirituality Project",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-greenlatinos",
+    "name": "GreenLatinos",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-izaak-walton-league-of-america",
+    "name": "Izaak Walton League of America",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lake-erie-charter-boat-association",
+    "name": "Lake Erie Charter Boat Association",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lake-superior-watershed-conservancy",
+    "name": "Lake Superior Watershed Conservancy",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-land-trust-alliance",
+    "name": "Land Trust Alliance",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-lake-michigan-region",
+    "name": "League of Women Voters Lake Michigan Region",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lighthawk",
+    "name": "Lighthawk",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-national-parks-conservation-association",
+    "name": "National Parks Conservation Association",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-national-wildlife-federation",
+    "name": "National Wildlife Federation",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-natural-resources-defense-council",
+    "name": "Natural Resources Defense Council",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-plastic-oceans",
+    "name": "Plastic Oceans",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-restore-america-s-estuaries",
+    "name": "Restore America's Estuaries",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-river-network",
+    "name": "River Network",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-the-stewardship-network",
+    "name": "The Stewardship Network",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-trout-unlimited",
+    "name": "Trout Unlimited",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-union-of-concerned-scientists",
+    "name": "Union of Concerned Scientists",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-water-protection-network",
+    "name": "Water Protection Network",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-the-wetlands-initiative",
+    "name": "The Wetlands Initiative",
+    "type": "nonprofit",
+    "base": "Regional / national",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-bluestem-communications",
+    "name": "Bluestem Communications",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-bright-neighborhood-cdc-chicago-watershed-allian",
+    "name": "Bright Neighborhood CDC/Chicago Watershed Alliance",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-brookfield-zoo",
+    "name": "Brookfield Zoo",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-environment-illinois",
+    "name": "Environment Illinois",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-great-lakes-boating-federation",
+    "name": "Great Lakes Boating Federation",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-historic-pullman-empowerment-organization",
+    "name": "Historic Pullman Empowerment Organization",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-illinois-council-for-trout-unlimited",
+    "name": "Illinois Council for Trout Unlimited",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-illinois-division-of-the-izaak-walton-league",
+    "name": "Illinois Division of the Izaak Walton League",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-illinois-environmental-council",
+    "name": "Illinois Environmental Council",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-illinois-sierra-club",
+    "name": "Illinois Sierra Club",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-illinois",
+    "name": "League of Women Voters of Illinois",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-light-up-lawndale",
+    "name": "Light Up Lawndale",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-little-village-environmental-justice-organizatio",
+    "name": "Little Village Environmental Justice Organization",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-metropolitan-planning-council",
+    "name": "Metropolitan Planning Council",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-midwest-pesticide-action-center",
+    "name": "Midwest Pesticide Action Center",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-prairie-rivers-network",
+    "name": "Prairie Rivers Network",
+    "type": "nonprofit",
+    "base": "IL",
+    "states": [
+      "IL"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-the-st-joe-river-association-inc",
+    "name": "Friends of the St. Joe River Association Inc.",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-gary-advocates-for-responsible-development",
+    "name": "Gary Advocates for Responsible Development",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-griffith-izaak-walton-league-of-america",
+    "name": "Griffith Izaak Walton League of America",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-hoosier-environmental-council",
+    "name": "Hoosier Environmental Council",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-indiana-conservation-voters",
+    "name": "Indiana Conservation Voters",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-indiana-division-of-the-izaak-walton-league-of-a",
+    "name": "Indiana Division of the Izaak Walton League of America",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-indiana-dunes-tourism",
+    "name": "Indiana Dunes Tourism",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-indiana-wildlife-federation",
+    "name": "Indiana Wildlife Federation",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-just-transition-northwest-indiana",
+    "name": "Just Transition Northwest Indiana",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-indiana",
+    "name": "League of Women Voters of Indiana",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-northwest-indiana-paddling-association",
+    "name": "Northwest Indiana Paddling Association",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-northwest-indiana-steelheaders",
+    "name": "Northwest Indiana Steelheaders",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-sierra-club-hoosier-chapter",
+    "name": "Sierra Club Hoosier Chapter",
+    "type": "nonprofit",
+    "base": "IN",
+    "states": [
+      "IN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-baysail-appledore-schooners",
+    "name": "BaySail-Appledore Schooners",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-clean-water-action-michigan",
+    "name": "Clean Water Action - Michigan",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-cleanup-club",
+    "name": "Cleanup Club",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-clinton-river-watershed-council",
+    "name": "Clinton River Watershed Council",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-conservation-resource-alliance",
+    "name": "Conservation Resource Alliance",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-cranbrook-institute-of-science",
+    "name": "Cranbrook Institute of Science",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-detroit-zoological-society",
+    "name": "Detroit Zoological Society",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-dwight-lydell-chapter-of-the-izaak-walton-league",
+    "name": "Dwight Lydell Chapter of the Izaak Walton League",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-eastside-community-network",
+    "name": "Eastside Community Network",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-environment-michigan",
+    "name": "Environment Michigan",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-flint-river-watershed-coalition",
+    "name": "Flint River Watershed Coalition",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-the-detroit-river",
+    "name": "Friends of the Detroit River",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-the-st-clair",
+    "name": "Friends of the St. Clair",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-the-rouge",
+    "name": "Friends of the Rouge",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-genesee-county-hispanic-latino-collaborative-la-",
+    "name": "Genesee County Hispanic Latino Collaborative - La Placita",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-groundwork-center-for-resilient-communities",
+    "name": "Groundwork Center for Resilient Communities",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-huron-pines",
+    "name": "Huron Pines",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-international-association-for-great-lakes-resear",
+    "name": "International Association for Great Lakes Research",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-john-ball-zoological-gardens-john-ball-zoo-socie",
+    "name": "John Ball Zoological Gardens/John Ball Zoo Society",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-kalamazoo-river-cleanup-coalition",
+    "name": "Kalamazoo River Cleanup Coalition",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-kalamazoo-river-protection-association",
+    "name": "Kalamazoo River Protection Association",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-kalamazoo-river-sturgeon-for-tomorrow",
+    "name": "Kalamazoo River Sturgeon for Tomorrow",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-michigan",
+    "name": "League of Women Voters of Michigan",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-legacy-land-conservancy",
+    "name": "Legacy Land Conservancy",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-audubon-society",
+    "name": "Michigan Audubon Society",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-climate-action-network",
+    "name": "Michigan Climate Action Network",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-council-of-trout-unlimited",
+    "name": "Michigan Council of Trout Unlimited",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-forest-association",
+    "name": "Michigan Forest Association",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-green-muslims",
+    "name": "Michigan Green Muslims",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-microplastics-coalition",
+    "name": "Michigan Microplastics Coalition",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-sustainable-business-forum",
+    "name": "Michigan Sustainable Business Forum",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-united-conservation-clubs",
+    "name": "Michigan United Conservation Clubs",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-michigan-wildlife-conservancy",
+    "name": "Michigan Wildlife Conservancy",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-middle-grand-river-organization-of-watersheds",
+    "name": "Middle Grand River Organization of Watersheds",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-mona-lake-watershed-council",
+    "name": "Mona Lake Watershed Council",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-muskegon-river-watershed-assembly",
+    "name": "Muskegon River Watershed Assembly",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-northern-initiatives",
+    "name": "Northern Initiatives",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-saugatuck-dunes-coastal-alliance",
+    "name": "Saugatuck Dunes Coastal Alliance",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-southwest-detroit-environmental-vision",
+    "name": "Southwest Detroit Environmental Vision",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wastewater-education-501-c-3",
+    "name": "Wastewater Education 501(c)3",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-watershed-center-grand-traverse-bay",
+    "name": "Watershed Center Grand Traverse Bay",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-we-the-people-of-detroit",
+    "name": "We the People of Detroit",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-west-michigan-environmental-action-council",
+    "name": "West Michigan Environmental Action Council",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisdom-institute",
+    "name": "Wisdom Institute",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-young-gifted-green",
+    "name": "Young, Gifted & Green",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-zero-waste-detroit",
+    "name": "Zero Waste Detroit",
+    "type": "nonprofit",
+    "base": "MI",
+    "states": [
+      "MI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-bush-lake-chapter-izaak-walton-league",
+    "name": "Bush Lake Chapter Izaak Walton League",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-clean-water-action-minnesota",
+    "name": "Clean Water Action - Minnesota",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-minnesota",
+    "name": "League of Women Voters of Minnesota",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-minnesota-center-for-environmental-advocacy",
+    "name": "Minnesota Center for Environmental Advocacy",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-minnesota-wildlife-federation",
+    "name": "Minnesota Wildlife Federation",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-minnesota-council-of-trout-unlimited",
+    "name": "Minnesota Council of Trout Unlimited",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-st-louis-river-alliance",
+    "name": "St. Louis River Alliance",
+    "type": "nonprofit",
+    "base": "MN",
+    "states": [
+      "MN"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-buffalo-audubon-society",
+    "name": "Buffalo Audubon Society",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-cayuga-lake-watershed-network",
+    "name": "Cayuga Lake Watershed Network",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-citizen-science-community-resources",
+    "name": "Citizen Science Community Resources",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-coalition-on-west-valley-nuclear-wastes",
+    "name": "Coalition on West Valley Nuclear Wastes",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-environmental-advocates-of-new-york",
+    "name": "Environmental Advocates of New York",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-genesee-land-trust",
+    "name": "Genesee Land Trust",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-genesee-river-watch",
+    "name": "Genesee River Watch",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-genesee-valley-audubon-society",
+    "name": "Genesee Valley Audubon Society",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-new-york",
+    "name": "League of Women Voters of New York",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-new-york-state-division-of-the-izaak-walton-leag",
+    "name": "New York State Division of the Izaak Walton League",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-new-york-state-zoo",
+    "name": "New York State Zoo",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-nypirg",
+    "name": "NYPIRG",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-onondaga-audubon",
+    "name": "Onondaga Audubon",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-residents-for-responsible-government",
+    "name": "Residents for Responsible Government",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-save-the-river",
+    "name": "Save the River",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-seneca-park-zoo",
+    "name": "Seneca Park Zoo",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-talking-rivers",
+    "name": "Talking Rivers",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-western-new-york-environmental-alliance",
+    "name": "Western New York Environmental Alliance",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-western-new-york-land-conservancy",
+    "name": "Western New York Land Conservancy",
+    "type": "nonprofit",
+    "base": "NY",
+    "states": [
+      "NY"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-black-environmental-leaders-association",
+    "name": "Black Environmental Leaders Association",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-chagrin-river-watershed-partners",
+    "name": "Chagrin River Watershed Partners",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-conservancy-for-cuyahoga-valley-national-park",
+    "name": "Conservancy for Cuyahoga Valley National Park",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-environment-ohio",
+    "name": "Environment Ohio",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-environmental-health-watch",
+    "name": "Environmental Health Watch",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-euclid-creek",
+    "name": "Friends of Euclid Creek",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-the-crooked-river",
+    "name": "Friends of the Crooked River",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-headwaters-chapter-izaak-walton-league-of-americ",
+    "name": "Headwaters Chapter Izaak Walton League of America",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lake-erie-advocates",
+    "name": "Lake Erie Advocates",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lake-erie-foundation",
+    "name": "Lake Erie Foundation",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-ohio-sportsmen",
+    "name": "League of Ohio Sportsmen",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-ohio",
+    "name": "League of Women Voters of Ohio",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-national-museum-of-the-great-lakes",
+    "name": "National Museum of the Great Lakes",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-ohio-conservation-federation",
+    "name": "Ohio Conservation Federation",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-the-ohio-division-of-the-izaak-walton-league-of-",
+    "name": "The Ohio Division of the Izaak Walton League of America",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-ohio-sierra-club",
+    "name": "Ohio Sierra Club",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-ohio-wetlands-association",
+    "name": "Ohio Wetlands Association",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-organic-connects-inc",
+    "name": "Organic Connects Inc.",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-partners-for-clean-streams",
+    "name": "Partners for Clean Streams",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-tinkers-creek-watershed-partners",
+    "name": "Tinkers Creek Watershed Partners",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-west-creek-conservancy",
+    "name": "West Creek Conservancy",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-western-reserve-land-conservancy",
+    "name": "Western Reserve Land Conservancy",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-winous-point-marsh-conservancy",
+    "name": "Winous Point Marsh Conservancy",
+    "type": "nonprofit",
+    "base": "OH",
+    "states": [
+      "OH"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-environment-erie",
+    "name": "Environment Erie",
+    "type": "nonprofit",
+    "base": "PA",
+    "states": [
+      "PA"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lake-erie-region-conservancy",
+    "name": "Lake Erie Region Conservancy",
+    "type": "nonprofit",
+    "base": "PA",
+    "states": [
+      "PA"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-nature-abounds",
+    "name": "Nature Abounds",
+    "type": "nonprofit",
+    "base": "PA",
+    "states": [
+      "PA"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-penn-environment",
+    "name": "Penn Environment",
+    "type": "nonprofit",
+    "base": "PA",
+    "states": [
+      "PA"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-dairy-grazing-apprenticeship",
+    "name": "Dairy Grazing Apprenticeship",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-discovery-world",
+    "name": "Discovery World",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-gathering-waters-wisconsin-s-alliance-for-land-t",
+    "name": "Gathering Waters: Wisconsin's Alliance for Land Trusts",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-green-lake-association",
+    "name": "Green Lake Association",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-lakeshore-natural-resource-partnership",
+    "name": "Lakeshore Natural Resource Partnership",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-league-of-women-voters-of-wisconsin",
+    "name": "League of Women Voters of Wisconsin",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-midwest-environmental-advocates",
+    "name": "Midwest Environmental Advocates",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-milwaukee-riverkeeper",
+    "name": "Milwaukee Riverkeeper",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-river-alliance-of-wisconsin",
+    "name": "River Alliance of Wisconsin",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-river-revitalization-foundation",
+    "name": "River Revitalization Foundation",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-sierra-club-john-muir-chapter",
+    "name": "Sierra Club - John Muir Chapter",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-s-o-h2o",
+    "name": "S.O.H2O",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-southeastern-wisconsin-watersheds-trust-inc",
+    "name": "Southeastern Wisconsin Watersheds Trust Inc.",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-superior-rivers-watershed-association",
+    "name": "Superior Rivers Watershed Association",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-environment",
+    "name": "Wisconsin Environment",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-green-muslims",
+    "name": "Wisconsin Green Muslims",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-lakes",
+    "name": "Wisconsin Lakes",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-league-of-conservation-voters",
+    "name": "Wisconsin League of Conservation Voters",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-trout-unlimited",
+    "name": "Wisconsin Trout Unlimited",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-wetlands-association",
+    "name": "Wisconsin Wetlands Association",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-wisconsin-wildlife-federation",
+    "name": "Wisconsin Wildlife Federation",
+    "type": "nonprofit",
+    "base": "WI",
+    "states": [
+      "WI"
+    ],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-friends-of-the-coves",
+    "name": "Friends of the Coves",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-georgian-bay-association",
+    "name": "Georgian Bay Association",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-georgian-bay-eco-museum",
+    "name": "Georgian Bay Eco Museum",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-georgian-bay-forever",
+    "name": "Georgian Bay Forever",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-nature-quebec",
+    "name": "Nature Quebec",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-reforest-london",
+    "name": "ReForest London",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-sierra-club-ontario",
+    "name": "Sierra Club Ontario",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
+  },
+  {
+    "id": "org-toronto-green-community",
+    "name": "Toronto Green Community",
+    "type": "nonprofit",
+    "base": "Ontario / Québec, Canada",
+    "states": [],
+    "lakes": [],
+    "issues": [
+      "great-lakes-protection"
+    ],
+    "focus": [
+      "coalition-member"
+    ],
+    "asking_for": "",
+    "url": "",
+    "source_ids": [
+      "src-how-coalition"
+    ],
+    "depth": "roster"
   }
 ]
