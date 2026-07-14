@@ -44,17 +44,17 @@
   {
     "id": "win-glpc-cleanup",
     "issue": "plastics",
-    "title": "244,000 pieces removed by binational cleanup tech",
-    "what_changed": "Great Lakes Plastic Cleanup has removed 244K+ litter items using in-water capture technology across 140+ partner organizations in two countries",
-    "how": "Technology (Seabins, LittaTraps) deployed through partner marinas and waterfronts rather than new-built infrastructure, so partners keep their own operations while GLPC coordinates and counts.",
+    "title": "277,000+ pieces removed and reported by a binational cleanup network",
+    "what_changed": "Great Lakes Plastic Cleanup reports more than 277,000 pieces of plastic and debris removed and recorded across its network through the 2025 season, from 2,800+ data submissions",
+    "how": "Cleanup technology (Seabins, LittaTraps, beach robots) deployed through collaborating marinas and waterfronts rather than new-built infrastructure, so partners keep their own operations while GLPC coordinates and counts.",
     "who": [
       "org-glpc"
     ],
     "playbook": "Don't ask partners to change how they work. Bring the tool to their existing operations and centralize only the counting.",
-    "year": 2024,
+    "year": 2026,
     "measurable": true,
     "source_ids": [
-      "src-policy-landscape"
+      "src-glpc-2026"
     ],
     "tags": [
       "cleanup",

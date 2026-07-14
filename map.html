@@ -145,7 +145,7 @@ function render() {
     } else {
       const hub = L.marker([g[0].lat, g[0].lng], {
         icon: L.divIcon({className: "", html: hubHtml(g.length), iconSize: [28, 28], iconAnchor: [14, 14]}),
-        title: g.length + " organizations here — click to fan out",
+        title: g.length + " organizations here; click to fan out",
         keyboard: true
       }).addTo(map);
       hub.on("click mouseover keypress", e => {

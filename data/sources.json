@@ -57,7 +57,7 @@
   },
   "src-policy-landscape": {
     "citation": "State plastic policy landscape compilation (bag/foam/preemption by state), The Whole Board research file, April 2026",
-    "url": "https://github.com/shaycranmer/thewholeboard",
+    "url": "https://github.com/shaycranmer/thewholeboard/tree/main/data",
     "type": "our-synthesis",
     "confidence": "moderate",
     "retrieved": "2026-04-14"
@@ -71,7 +71,7 @@
   },
   "src-landscape-research": {
     "citation": "Great Lakes protection landscape, organizational research compilation (federal, state, tribal, academic, nonprofit, coordination tiers), The Whole Board research file",
-    "url": "https://github.com/shaycranmer/thewholeboard",
+    "url": "https://github.com/shaycranmer/thewholeboard/tree/main/data",
     "type": "our-synthesis",
     "confidence": "moderate",
     "retrieved": "2026-04-14"
@@ -89,5 +89,12 @@
     "type": "peer-reviewed",
     "confidence": "strong",
     "retrieved": "2026-07-11"
+  },
+  "src-glpc-2026": {
+    "citation": "Great Lakes Plastic Cleanup, 2025 season data release: 277,000+ pieces of plastic and debris removed and recorded, 2,800+ data submissions (May 26, 2026)",
+    "url": "https://www.greatlakesplasticcleanup.org/post/new-great-lakes-cleanup-data-reveals-shifting-patterns-of-plastic-pollution",
+    "type": "program-data",
+    "confidence": "strong",
+    "retrieved": "2026-07-13"
   }
 }

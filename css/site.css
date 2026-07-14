@@ -1,4 +1,4 @@
-/* The Whole Board — design tokens per Design System.md (post-riot, July 2026)
+/* The Whole Board · design tokens per Design System.md (post-riot, July 2026)
    Laws: blue backgrounds only; coral in small doses; 16px text minimum;
    colored shadows allowed; motion respects prefers-reduced-motion. */
 
@@ -105,3 +105,7 @@ h1{font-weight:normal;line-height:1.32}
 .prose h2{font-weight:normal;font-size:26px;margin:40px 0 14px}
 
 footer{text-align:center;padding:26px;font-size:14px;color:rgba(22,65,79,.55);font-family:var(--sans);border-top:1px solid rgba(22,65,79,.1)}
+
+/* long URLs must never overflow on mobile */
+.prose a,
+#source-list a { overflow-wrap: anywhere; }
